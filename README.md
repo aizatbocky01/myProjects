@@ -43,23 +43,52 @@ This repository is a **gallery of my personal projects**. Each project has its o
 ## 🎨 Colours I Can Change Into (My Tech Stack)
 
 **Languages**
-![Python](https://img.shields.io/badge/Python-1A9E9A?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-23B5AE?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-C99512?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-1D4A2A?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3567D6?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-1FA3B0?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-3567D6?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-1FA3B0?style=flat-square&logo=javascript&logoColor=white)
+![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-3567D6?style=flat-square&logo=html5&logoColor=white)
+![C](https://img.shields.io/badge/C-1FA3B0?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-3567D6?style=flat-square&logo=cplusplus&logoColor=white)
 
-**Frameworks & Tools**
-![React](https://img.shields.io/badge/React-2A62C9?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-1F4FA0?style=flat-square&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-B8860B?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-D2741A?style=flat-square&logo=git&logoColor=white)
+**Generative AI**
+![LangChain](https://img.shields.io/badge/LangChain-C23BB5?style=flat-square&logo=langchain&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google%20ADK-D61F5B?style=flat-square&logo=google&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-C23BB5?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-D61F5B?style=flat-square&logo=n8n&logoColor=white)
+![Upsonic](https://img.shields.io/badge/Upsonic-C23BB5?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-D61F5B?style=flat-square)
 
-**Databases & Cloud**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-C0651C?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-A0461A?style=flat-square&logo=mongodb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-D4A017?style=flat-square&logo=amazonwebservices&logoColor=white)
+**Machine Learning**
+![PyTorch](https://img.shields.io/badge/PyTorch-E0702A?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-C99512?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-E0702A?style=flat-square&logo=keras&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-C99512?style=flat-square&logo=streamlit&logoColor=white)
 
-<sub>Each group follows the chameleon's colours: turquoise → blues → gold → orange. Find more logos at [shields.io](https://shields.io) and [simpleicons.org](https://simpleicons.org).</sub>
+**Backend**
+![FastAPI](https://img.shields.io/badge/FastAPI-1FA88A?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-2E8B57?style=flat-square&logo=django&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-1FA88A?style=flat-square&logo=celery&logoColor=white)
+
+**Vector Databases**
+![Qdrant](https://img.shields.io/badge/Qdrant-4E6CF5?style=flat-square)
+![Pinecone](https://img.shields.io/badge/Pinecone-6C4BD6?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-4E6CF5?style=flat-square)
+
+**Databases**
+![Oracle PL/SQL](https://img.shields.io/badge/Oracle%20PL%2FSQL-E05A5A?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-B8461E?style=flat-square)
+
+**Tools & Platforms**
+![Git](https://img.shields.io/badge/Git-1D4A2A?style=flat-square&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-17795E?style=flat-square&logo=gitlab&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-1D4A2A?style=flat-square&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-17795E?style=flat-square&logo=docker&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-1D4A2A?style=flat-square&logo=tailscale&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-17795E?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-1D4A2A?style=flat-square&logo=claude&logoColor=white)
+
+<sub>Each group takes its colours from the chameleon's palettes.</sub>
 
 <img src="assets/chameleon-divider.svg" width="100%"/>
 
