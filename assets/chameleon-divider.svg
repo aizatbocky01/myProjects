@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="16" viewBox="0 0 1000 16">
+  <!-- 🦎 Colour-shifting divider in turquoise and gold -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1A9E9A">
+        <animate attributeName="stop-color" dur="16s" repeatCount="indefinite"
+          values="#1A9E9A;#2A62C9;#23A048;#1A9E9A"/>
+      </stop>
+      <stop offset="35%" stop-color="#3FD0C9">
+        <animate attributeName="stop-color" dur="16s" repeatCount="indefinite"
+          values="#3FD0C9;#4C9BFF;#4CD964;#3FD0C9"/>
+      </stop>
+      <stop offset="70%" stop-color="#F2CF5B">
+        <animate attributeName="stop-color" dur="16s" repeatCount="indefinite"
+          values="#F2CF5B;#F5A93B;#EE7B3A;#F2CF5B"/>
+      </stop>
+      <stop offset="100%" stop-color="#C99512">
+        <animate attributeName="stop-color" dur="16s" repeatCount="indefinite"
+          values="#C99512;#D2741A;#B8461E;#C99512"/>
+      </stop>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="5" width="1000" height="6" rx="3" fill="url(#g)"/>
+</svg>
