@@ -1,14 +1,14 @@
 <div align="center">
 
-# 👋 Hi, I'm [Your Name]
+# 👋 Hi, I'm Aizat
 
-### [Your Role — e.g. Software Developer · Builder · Lifelong Learner]
+### [ AIOps/AI Engineer · Chameleon Lover · INTJ ]
 
-*[One-line tagline — e.g. "I turn ideas into working software, one side project at a time."]*
+*[Be a Chameleon, Camouflage with your surroundings]*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://your-portfolio-link.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
+[![Resume](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://canva.link/6zqfu3k218s16cv)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-aizat-bin-zabidi/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aizatzabidi.career@gmail.com)
 
 </div>
 
@@ -32,10 +32,10 @@ This repository is a **gallery of my personal projects**. Each project has its o
 
 | | Project | Description | Tech | Status |
 |:-:|---|---|---|:-:|
-| 🧩 | [**Project One**](projects/project-one.md) | A short, one-sentence pitch of what it does. | `Python` `FastAPI` | ✅ Complete |
-| 📱 | [**Project Two**](projects/project-two.md) | A short, one-sentence pitch of what it does. | `React` `Node.js` | 🚧 In Progress |
-| 🤖 | [**Project Three**](projects/project-three.md) | A short, one-sentence pitch of what it does. | `TypeScript` `PostgreSQL` | ✅ Complete |
-| 🎮 | [**Project Four**](projects/project-four.md) | A short, one-sentence pitch of what it does. | `C#` `Unity` | 💡 Planned |
+| 🎮 | [**Drone Crack Detection**](projects/droneCracksDetection.md) | FYP Project - Building Maintenance and Surveillance | `Python` `CNN` `Computer Vision` `` | ✅ Complete |
+| 📱 | [**Cash Flow Tracking**](projects/cashFlowTracking.md) | Tracking finance flows - personal access . | `Docker` `WSL` `Tailscale` | ✅ Complete |
+| 🤖 | [**Gym Personal Assistant**](projects/project-three.md) | AI Assisted Gym Buddy | `--` `--` | 💡 Planned |
+| 🎮 | [**Personal Chameleon Buddy**](projects/project-four.md) | Like a mini companion in local desktop | `--` `--` | 💡 Planned |
 
 <sub>Click any project name to read its full write-up.</sub>
 
