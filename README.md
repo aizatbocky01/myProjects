@@ -31,8 +31,8 @@ This repository is a **gallery of my personal projects**. Each project has its o
 
 | | Project | Description | Tech | Status |
 |:-:|---|---|---|:-:|
-| 🎮 | [**Drone Crack Detection**](droneCracksDetection.md) | FYP Project - Building Maintenance and Surveillance | `Python` `CNN` `Computer Vision` | ![Complete](https://img.shields.io/badge/-Complete-1A9E9A?style=flat-square) |
-| 📱 | [**Cash Flow Tracking**](cashFlowTracking.md) | Tracking finance flows - personal access . | `Docker` `WSL` `Tailscale` | ![Complete](https://img.shields.io/badge/-Complete-1A9E9A?style=flat-square) |
+| 🎮 | [**Drone Crack Detection**](projects/droneCracksDetection.md) | FYP Project - Building Maintenance and Surveillance | `Python` `CNN` `Computer Vision` | ![Complete](https://img.shields.io/badge/-Complete-1A9E9A?style=flat-square) |
+| 📱 | [**Cash Flow Tracking**](projects/cashFlowTracking.md) | Tracking finance flows - personal access . | `Docker` `WSL` `Tailscale` | ![Complete](https://img.shields.io/badge/-Complete-1A9E9A?style=flat-square) |
 | 🤖 | **Gym Personal Assistant** | AI Assisted Gym Buddy | `--` `--` | ![Planned](https://img.shields.io/badge/-Planned-2A62C9?style=flat-square) |
 | 🎮 | **Personal Chameleon Buddy** | Like a mini companion in local desktop | `--` `--` | ![Planned](https://img.shields.io/badge/-Planned-2A62C9?style=flat-square) |
 

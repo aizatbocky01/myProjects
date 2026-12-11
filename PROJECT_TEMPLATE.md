@@ -8,11 +8,11 @@
 ![Type](https://img.shields.io/badge/Type-Web%20App-C99512?style=flat-square)
 ![Year](https://img.shields.io/badge/Year-2026-2A62C9?style=flat-square)
 
-[⬅ Back to all projects](README.md)
+[⬅ Back to all projects](../README.md)
 
 </div>
 
-<img src="assets/chameleon-divider.svg" width="100%"/>
+<img src="../assets/chameleon-divider.svg" width="100%"/>
 
 ## 📖 Overview
 
@@ -26,7 +26,7 @@
 
 [How does your project solve it? Describe the approach at a high level. No code needed.]
 
-<img src="assets/chameleon-divider.svg" width="100%"/>
+<img src="../assets/chameleon-divider.svg" width="100%"/>
 
 ## 🌿 Key Features
 
@@ -35,12 +35,12 @@
 - 🍃 **Feature three**: short explanation of what it does
 - 🍃 **Feature four**: short explanation of what it does
 
-<img src="assets/chameleon-divider.svg" width="100%"/>
+<img src="../assets/chameleon-divider.svg" width="100%"/>
 
 ## 🖼️ Screenshots / Demo
 
-<!-- Put images in assets/<project-name>/ and link them like below -->
-<!-- ![Home screen](assets/project-name/home.png) -->
+<!-- Put images in /assets/<project-name>/ and link them like below -->
+<!-- ![Home screen](../assets/project-name/home.png) -->
 
 | Home | Feature View |
 |:-:|:-:|
@@ -49,7 +49,7 @@
 🎥 **Demo video:** [link to video or GIF, if available]
 🌐 **Live site:** [link, if deployed]
 
-<img src="assets/chameleon-divider.svg" width="100%"/>
+<img src="../assets/chameleon-divider.svg" width="100%"/>
 
 ## 🎨 Tech Stack
 
@@ -60,7 +60,7 @@
 | **Database** | e.g. PostgreSQL |
 | **Hosting / DevOps** | e.g. Docker, AWS |
 
-<img src="assets/chameleon-divider.svg" width="100%"/>
+<img src="../assets/chameleon-divider.svg" width="100%"/>
 
 ## 🏗️ How It Works
 
@@ -70,7 +70,7 @@
 [ User ] → [ Frontend ] → [ API Server ] → [ Database ]
 ```
 
-<img src="assets/chameleon-divider.svg" width="100%"/>
+<img src="../assets/chameleon-divider.svg" width="100%"/>
 
 ## 🧗 Challenges & What I Learned
 
@@ -89,6 +89,6 @@
 
 <div align="center">
 
-[⬅ Back to all projects](README.md)
+[⬅ Back to all projects](../README.md)
 
 </div>
