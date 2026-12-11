@@ -1,22 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="16" viewBox="0 0 1000 16">
-  <!-- 🦎 Colour-shifting divider in turquoise and gold -->
+  <!-- 🦎 Divider that changes colour in step with the chameleon in the banner -->
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#1A9E9A">
-        <animate attributeName="stop-color" dur="16s" repeatCount="indefinite"
-          values="#1A9E9A;#2A62C9;#23A048;#1A9E9A"/>
+      <stop offset="0%" stop-color="#3567D6">
+        <animate attributeName="stop-color" dur="20s" repeatCount="indefinite" keyTimes="0;0.17;0.25;0.42;0.5;0.67;0.75;0.92;1" values="#3567D6;#3567D6;#D61F5B;#D61F5B;#F2843A;#F2843A;#1FA88A;#1FA88A;#3567D6"/>
       </stop>
-      <stop offset="35%" stop-color="#3FD0C9">
-        <animate attributeName="stop-color" dur="16s" repeatCount="indefinite"
-          values="#3FD0C9;#4C9BFF;#4CD964;#3FD0C9"/>
+      <stop offset="50%" stop-color="#43D9E6">
+        <animate attributeName="stop-color" dur="20s" repeatCount="indefinite" keyTimes="0;0.17;0.25;0.42;0.5;0.67;0.75;0.92;1" values="#43D9E6;#43D9E6;#FF7A9C;#FF7A9C;#FFC15E;#FFC15E;#6BEBA6;#6BEBA6;#43D9E6"/>
       </stop>
-      <stop offset="70%" stop-color="#F2CF5B">
-        <animate attributeName="stop-color" dur="16s" repeatCount="indefinite"
-          values="#F2CF5B;#F5A93B;#EE7B3A;#F2CF5B"/>
-      </stop>
-      <stop offset="100%" stop-color="#C99512">
-        <animate attributeName="stop-color" dur="16s" repeatCount="indefinite"
-          values="#C99512;#D2741A;#B8461E;#C99512"/>
+      <stop offset="100%" stop-color="#D648C9">
+        <animate attributeName="stop-color" dur="20s" repeatCount="indefinite" keyTimes="0;0.17;0.25;0.42;0.5;0.67;0.75;0.92;1" values="#D648C9;#D648C9;#2ED3B0;#2ED3B0;#4E6CF5;#4E6CF5;#FF6B6B;#FF6B6B;#D648C9"/>
       </stop>
     </linearGradient>
   </defs>
