@@ -43,6 +43,11 @@ a row to the Rules tab, files the other waiting rows with the same keyword, and 
 automatically on every later import. The keyword must name the payee: bank wording that every
 transfer has, such as `IBK FUND TFR FR A/C`, is refused.
 
+On a transfer, the keyword can also be the note typed with it, such as `RentNov26`. Tap
+**Name** or **Note** under the box to use either. The note is filled in for you when the
+same note comes back every month (a standing instruction), or when the name is already
+filed under two categories (often your own name).
+
 Picked the wrong one? Every save shows **Undo** for 30 minutes.
 
 </td>
@@ -70,6 +75,10 @@ other row that rule filed move to the new category together. Undo works here as 
 Income, spending, savings and net, then spending by group against the budgets on the
 Categories tab. Further down: income by source, fixed commitments (paid or not seen yet) and
 your DSR.
+
+**Year** adds the months up: the year's totals, income against spending month by month (tap a
+month for its figures), spending by group with a monthly average against budget, and which
+accounts have rows in which months, so a missing statement shows as a gap.
 
 </td>
 </tr>
@@ -177,8 +186,9 @@ docker compose up -d --build
   to let Docker through the firewall for private networks.
 - Pages: **Upload** (the totals check before anything is written), **Review** (rows without a
   category, and the Reviewed tab to change filed ones), **This month** (income, spending by
-  group against budget, fixed commitments and DSR), **Cashback** (per card, per month, year to
-  date).
+  group against budget, fixed commitments and DSR), **Year** (the months added up, a month-by-month
+  chart, spending by group, and which accounts have rows in which months), **Cashback** (per
+  card, per month, year to date).
 
 The app reads the sheet at most once a minute; use the Refresh link after editing the sheet by hand.
 
@@ -194,7 +204,7 @@ workbook's own names are accepted too (second column below).
 | Rules | Keyword, Category, Merchant, Account, Direction, Notes | Keyword (contains), Merchant Name, Only for Account | First match wins, top to bottom. Account = account names or types, comma-separated. Direction = In/Out (optional column). `re:` starts a regex. Keep cashback rows above PAYMENT. Blank rows are skipped. |
 | Accounts | Account, Type, Institution, **Statement Type**, **Match**, Active, Notes | add Statement Type and Match | Statement Type picks the parser. Match = last 4 digits or a word in the product name. |
 | Categories | Category, Group, Type, Monthly Budget (RM), Notes | Kind, Monthly Budget | Type: Income, Expense, Saving or Transfer. Budgets feed This month. |
-| Commitments | Item, Kind, Category, Amount (RM), Account, Due Day, Start, End, Match, Notes | Monthly (RM), Pay From, Debt? | Kind *Loan* or Debt? = Y counts towards DSR. The list ends at the first empty Item. |
+| Commitments | Item, Kind, Category, Amount (RM), Account, Due Day, Start, End, Match, Notes | Monthly (RM), Pay From, Debt? | Kind *Loan* or Debt? = Y counts towards DSR. Start and End also limit when its Category is budgeted on This month and Year. The list ends at the first empty Item. |
 
 - Rows are written into the empty rows below the last one in use. No rows are inserted or
   deleted, so formula ranges such as `Transactions!$G$2:$G$10000` on other tabs keep covering
